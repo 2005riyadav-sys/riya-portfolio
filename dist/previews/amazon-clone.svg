@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#131C31"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="16" fill="url(#bg)"/>
+  <!-- Top Amazon-inspired navbar -->
+  <rect x="24" y="24" width="752" height="52" rx="10" fill="#17223B" stroke="#334155" stroke-opacity="0.5"/>
+  <rect x="44" y="40" width="90" height="20" rx="4" fill="#F59E0B" fill-opacity="0.9"/>
+  <rect x="156" y="36" width="380" height="28" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <rect x="502" y="36" width="34" height="28" rx="6" fill="#F59E0B"/>
+  <rect x="560" y="42" width="72" height="16" rx="4" fill="#334155"/>
+  <rect x="650" y="42" width="104" height="16" rx="4" fill="#3B82F6" fill-opacity="0.35"/>
+  <!-- Hero banner -->
+  <rect x="24" y="92" width="752" height="140" rx="12" fill="url(#accent)" fill-opacity="0.14" stroke="#6366F1" stroke-opacity="0.3"/>
+  <rect x="52" y="124" width="240" height="22" rx="6" fill="#F8FAFC" fill-opacity="0.9"/>
+  <rect x="52" y="158" width="320" height="14" rx="4" fill="#94A3B8" fill-opacity="0.6"/>
+  <rect x="52" y="186" width="120" height="28" rx="8" fill="#F59E0B"/>
+  <!-- Product Grid -->
+  <rect x="24" y="252" width="174" height="200" rx="12" fill="#17223B" stroke="#334155" stroke-opacity="0.5"/>
+  <rect x="40" y="268" width="142" height="96" rx="8" fill="#0F172A"/>
+  <circle cx="111" cy="316" r="24" fill="#3B82F6" fill-opacity="0.25"/>
+  <rect x="40" y="380" width="110" height="12" rx="4" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="40" y="402" width="70" height="12" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+  <rect x="40" y="424" width="142" height="16" rx="6" fill="#3B82F6" fill-opacity="0.3"/>
+
+  <rect x="216" y="252" width="174" height="200" rx="12" fill="#17223B" stroke="#334155" stroke-opacity="0.5"/>
+  <rect x="232" y="268" width="142" height="96" rx="8" fill="#0F172A"/>
+  <rect x="278" y="294" width="50" height="44" rx="8" fill="#8B5CF6" fill-opacity="0.3"/>
+  <rect x="232" y="380" width="124" height="12" rx="4" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="232" y="402" width="60" height="12" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+  <rect x="232" y="424" width="142" height="16" rx="6" fill="#3B82F6" fill-opacity="0.3"/>
+
+  <rect x="408" y="252" width="174" height="200" rx="12" fill="#17223B" stroke="#334155" stroke-opacity="0.5"/>
+  <rect x="424" y="268" width="142" height="96" rx="8" fill="#0F172A"/>
+  <circle cx="495" cy="316" r="24" fill="#F59E0B" fill-opacity="0.22"/>
+  <rect x="424" y="380" width="118" height="12" rx="4" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="424" y="402" width="76" height="12" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+  <rect x="424" y="424" width="142" height="16" rx="6" fill="#3B82F6" fill-opacity="0.3"/>
+
+  <rect x="600" y="252" width="176" height="200" rx="12" fill="#17223B" stroke="#334155" stroke-opacity="0.5"/>
+  <rect x="616" y="268" width="144" height="96" rx="8" fill="#0F172A"/>
+  <rect x="664" y="294" width="48" height="44" rx="22" fill="#38BDF8" fill-opacity="0.25"/>
+  <rect x="616" y="380" width="104" height="12" rx="4" fill="#E2E8F0" fill-opacity="0.8"/>
+  <rect x="616" y="402" width="68" height="12" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+  <rect x="616" y="424" width="144" height="16" rx="6" fill="#3B82F6" fill-opacity="0.3"/>
+</svg>
